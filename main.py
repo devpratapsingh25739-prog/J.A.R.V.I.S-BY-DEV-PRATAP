@@ -12,7 +12,7 @@ import sys
 import base64
 
 PORT = int(os.environ.get("PORT", 7777))
-GEMINI_API_KEY ="AQ.Ab8RN6KiFeT7zQr1me7qGEA1u6606NkNKG08qI6fdzMNhqfe1A"
+GEMINI_API_KEY ="AQ.Ab8RN6IEPf5-l_urHbG1hn2TAh6WQC98xKL2ElJPva4nl55flA"
 
 def get_available_models():
     models = []
